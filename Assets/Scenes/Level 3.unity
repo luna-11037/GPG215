@@ -1588,7 +1588,7 @@ Transform:
   m_GameObject: {fileID: 472935809}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 32.56, y: -59.61, z: -0.12}
+  m_LocalPosition: {x: -12.23, y: -23.78, z: -0.12}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1619,7 +1619,7 @@ MonoBehaviour:
   fallAcceleration: 85
   maxFallSpeed: 30
   groundingForce: -4.5
-  jumpPower: 30
+  jumpPower: 25
   jumpEndedEarlyGravity: 3
   jumpBuffer: 0.5
   coyoteTime: 0.5

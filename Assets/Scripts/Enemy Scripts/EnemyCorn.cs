@@ -10,7 +10,7 @@ public class EnemyCorn : EnemyBase
     [SerializeField] private Transform player;
 
     [Header("Attack Settings")]
-    [SerializeField] private int bombAmount = 5;
+    [SerializeField] private int bombAmount = 3;
     [SerializeField] private float attackCooldown = 3f;
     [SerializeField] private float launchDelay = 0.2f;
     [SerializeField] private float spreadDistance = 2f;
@@ -20,10 +20,10 @@ public class EnemyCorn : EnemyBase
         if (player == null)
             player = GameObject.FindWithTag("Player").transform;
 
-        StartCoroutine(AttackLoop());
+        StartCoroutine(CornAttack());
     }
 
-    private IEnumerator AttackLoop()
+    private IEnumerator CornAttack()
     {
         while (true)
         {

@@ -4,16 +4,16 @@ using UnityEngine;
 
 public class CornPool : MonoBehaviour
 {
-    [SerializeField] private EnemyCornBomb bombPrefab;
-    [SerializeField] private int poolSize = 5;
+    [SerializeField] private CornBomb bombPrefab;
+    [SerializeField] private int poolSize = 6;
 
-    private List<EnemyCornBomb> bombs = new List<EnemyCornBomb>();
+    private List<CornBomb> bombs = new List<CornBomb>();
 
     private void Start()
     {
         for (int i = 0; i < poolSize; i++)
         {
-            EnemyCornBomb bomb = Instantiate(bombPrefab, transform);
+            CornBomb bomb = Instantiate(bombPrefab, transform);
             bomb.gameObject.SetActive(false);
 
             bombs.Add(bomb);
@@ -22,7 +22,7 @@ public class CornPool : MonoBehaviour
 
     public void SpawnBomb(Vector3 position, Vector3 target)
     {
-        foreach (EnemyCornBomb bomb in bombs)
+        foreach (CornBomb bomb in bombs)
         {
             if (!bomb.gameObject.activeInHierarchy)
             {
@@ -33,6 +33,5 @@ public class CornPool : MonoBehaviour
             }
         }
 
-        Debug.Log("No available Corn Bombs!");
     }
 }

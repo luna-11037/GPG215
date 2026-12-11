@@ -1,17 +1,13 @@
 
 using UnityEngine;
 
-public class EnemyCornBomb : MonoBehaviour
+public class CornBomb : MonoBehaviour
 {
-    [Header("References")]
-    [SerializeField] private GameObject explosion;
-    [SerializeField] private LayerMask groundLayer;
     [SerializeField] private LayerMask playerLayer;
 
-    [Header("Settings")]
     [SerializeField] private float jumpHeight = 3f;
     [SerializeField] private float jumpSpeed = 3f;
-    [SerializeField] private float explosionRadius = 2f;
+    [SerializeField] private float explosionRadius = 1f;
     [SerializeField] private float damage = 20f;
 
     private Vector3 startPosition;
@@ -56,13 +52,13 @@ public class EnemyCornBomb : MonoBehaviour
     {
         isFlying = false;
 
-        Collider2D[] hits = Physics2D.OverlapCircleAll(
+        Collider2D hit = Physics2D.OverlapCircle(
             transform.position,
             explosionRadius,
             playerLayer
         );
 
-        foreach (Collider2D hit in hits)
+        if(hit!=null)
         {
             PlayerHealth health = hit.GetComponent<PlayerHealth>();
 

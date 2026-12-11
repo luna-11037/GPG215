@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1b58381da85cc204baa7e9aaea8df5b2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - broccoliPrefab: {fileID: 5917976266696100475, guid: bbd486aabc717fc47b2cb90fecae69a5, type: 3}
+  - carrotPrefab: {instanceID: 0}
+  - cornPrefab: {instanceID: 0}
+  - cornBombPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

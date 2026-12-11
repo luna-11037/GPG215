@@ -35,6 +35,10 @@ public class BossLaser : MonoBehaviour
 
         currentAngle = -90f;
         StartCoroutine(LaserLoop());
+
+        GameObject player = GameObject.FindWithTag("Player");
+        playerPosition = player.transform;
+        playerHealth = player.GetComponent<PlayerHealth>();
     }
 
     private IEnumerator LaserLoop()

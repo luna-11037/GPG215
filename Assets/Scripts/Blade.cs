@@ -10,7 +10,7 @@ public class Blade : MonoBehaviour
 
     [Header("References")]
     public GameObject bladeTrailPrefab;
-    [SerializeField] private BossHealth bossHealth;
+    [SerializeField] private EnemyBase health;
 
     [Header("Variables")]
     public float minCuttingVelocity = 0.001f;
@@ -120,12 +120,13 @@ public class Blade : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        
-        if (bossHealth != null)
+        if (other.gameObject.layer == 6)
         {
-            if (other.gameObject.layer == 6)
+            EnemyBase enemy = other.GetComponent<EnemyBase>();
+
+            if (enemy != null)
             {
-                bossHealth.HandleHealth(bladeDamage);
+                enemy.HandleHealth(bladeDamage);
             }
         }
     }

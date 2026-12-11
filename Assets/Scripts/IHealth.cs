@@ -1,15 +1,4 @@
-
-public interface IHealth 
+public interface IHealth
 {
-    public void HandleHealth()
-    {
-       
-    }
-
-
-    protected void HandleDeath()
-    {
-      
-    }
-
+    void HandleHealth(float damage);
 }

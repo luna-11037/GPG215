@@ -4,6 +4,17 @@ using UnityEngine.InputSystem;
 [RequireComponent (typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
+    #region AnimCaller Bools
+    public bool callAnimJump = false;
+    public bool callAnimRunRight = false;
+    public bool callAnimRunLeft = false;
+    public bool callIsLasering = false;
+    public bool callIsIdle = false;
+
+    //public bool animMoveCheckLeft = false; //This is to check if the player is moving or not for walk anim
+    //public bool animMoveCheckRight = false; 
+    #endregion
+
     //Reference to other script with the variables & stats
     [SerializeField] private ScriptableStats stats;
 
@@ -64,6 +75,8 @@ public class PlayerMovement : MonoBehaviour
         {
             jumpToConsume = true;
             timeJumpWasPressed = time;
+
+            callAnimJump = true; //Added for anim call
         }
     }
 
@@ -109,6 +122,8 @@ public class PlayerMovement : MonoBehaviour
             isGrounded = true;
             bufferedJumpUsable = true;
             endedJumpEarly = false;
+
+            callIsIdle = true; //Added for anim call
         }
         else if(isGrounded && !hitGround){
             isGrounded= false;
@@ -174,12 +189,16 @@ public class PlayerMovement : MonoBehaviour
             playerVelocity.x = Mathf.MoveTowards(playerVelocity.x,
                 0f,
                 deceleration * Time.deltaTime);
+
+            //callAnimRunLeft = true; //Added for anim call
         }
         else
         {
-            playerVelocity.x = Mathf.MoveTowards(playerVelocity.x,
+            playerVelocity.x = Mathf.MoveTowards(playerVelocity.x, //continues running because else is everything else possibly? It continues to run forever needs fixing
                 move.x * stats.maxSpeed,
                 stats.acceleration * Time.deltaTime);
+
+            //callAnimRunRight = true; //Added for anim call
         }
     }
     private void HandleGravity()

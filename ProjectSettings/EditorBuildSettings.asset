@@ -14,6 +14,21 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/LevelOne Remake.unity
     guid: 4aac0690e08b1e44a9f6aa1b14c128c9
+  - enabled: 1
+    path: Assets/Scenes/Start.unity
+    guid: 287fec0f48bdba649b39024e964c7e98
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 482f97a857a845e48811d9e0c72da964
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: af99df9f15a8ea9498f1878bdbc4e9a7
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 89c3c5d09d7511748b4518232d2f472f
+  - enabled: 1
+    path: Assets/Scenes/Leaderboard.unity
+    guid: 04689989637aa5c4291aab7e03da43b1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

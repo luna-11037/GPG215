@@ -1,8 +1,7 @@
-
 using TMPro;
 using UnityEngine;
 
-public class SpeedrunUI : MonoBehaviour
+public class SpeedrunTimerUI : MonoBehaviour
 {
     [SerializeField] private TMP_Text timerText;
 
@@ -13,8 +12,7 @@ public class SpeedrunUI : MonoBehaviour
 
     private void OnDisable()
     {
-        if (SpeedrunTime.Instance != null)
-            SpeedrunTime.Instance.OnTimeUpdated -= UpdateTimer;
+        SpeedrunTime.Instance.OnTimeUpdated -= UpdateTimer;
     }
 
     private void UpdateTimer(float time)

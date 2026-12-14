@@ -19,31 +19,31 @@ public class SceneManagerScript : MonoBehaviour
         }
     }
 
-    public void LoadScene(string sceneName)
+    public void LoadScene(int sceneIndex)
     {
-        SceneManager.LoadScene(sceneName);
+        SceneManager.LoadScene(sceneIndex);
     }
 
     public void LoadNextLevel()
     {
-        string currentScene = SceneManager.GetActiveScene().name;
+        int currentScene = SceneManager.GetActiveScene().buildIndex;
 
-        if (currentScene == "Start")
+        if (currentScene == 0)
         {
-            LoadScene("Level1");
+            SceneManager.LoadScene(1);
         }
-        else if (currentScene == "Level1")
+        else if (currentScene == 1)
         {
-            LoadScene("Level2");
+            SceneManager.LoadScene(2);
         }
-        else if (currentScene == "Level2")
+        else if (currentScene == 2)
         {
-            LoadScene("Level3");
+            SceneManager.LoadScene(3);
         }
-        else if (currentScene == "Level3")
+        else if (currentScene == 3)
         {
             SpeedrunTime.Instance.CompleteRun();
-            LoadScene("Leaderboard");
+            SceneManager.LoadScene(4);
         }
     }
 
@@ -56,9 +56,9 @@ public class SceneManagerScript : MonoBehaviour
 
     public void ReturnToStart()
     {
-        LootLockerManager.Instance.currentRunName = "";
         SpeedrunTime.Instance.ResetTimer();
-        LoadScene("Start");
+        LootLockerManager.Instance.StartNewGuestSession();
+        SceneManager.LoadScene(0);
     }
 
     public void ExitGame()

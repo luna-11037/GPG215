@@ -1,23 +1,55 @@
 
+using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
-public class RunName : MonoBehaviour
+public class RunNameUI : MonoBehaviour
 {
     [SerializeField] private TMP_InputField nameInput;
+    [SerializeField] private Button continueButton;
 
     public void StartRun()
     {
-        if (!LootLockerManager.Instance.sessionStarted)
+        if (string.IsNullOrWhiteSpace(nameInput.text))
             return;
 
-        string playerName = nameInput.text;
+        StartCoroutine(WaitForLogin());
+    }
 
-        bool validName = LootLockerManager.Instance.SetRunName(playerName);
+    private IEnumerator WaitForLogin()
+    {
+        continueButton.interactable = false;
 
-        if (validName)
+        float waitTime = 10f;
+
+        while (LootLockerManager.Instance != null &&
+               !LootLockerManager.Instance.sessionStarted &&
+               waitTime > 0)
         {
-            SceneManagerScript.Instance.LoadScene("Level1");
+            waitTime -= Time.deltaTime;
+            yield return null;
         }
+
+        if (LootLockerManager.Instance == null)
+        {
+            continueButton.interactable = true;
+            yield break;
+        }
+
+        if (!LootLockerManager.Instance.sessionStarted)
+        {
+            continueButton.interactable = true;
+            yield break;
+        }
+
+        if (!LootLockerManager.Instance.SetRunName(nameInput.text))
+        {
+            continueButton.interactable = true;
+            yield break;
+        }
+        SpeedrunTime.Instance.StartRun();
+        SceneManager.LoadScene("Level1");
     }
 }

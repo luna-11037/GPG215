@@ -867,6 +867,8 @@ MonoBehaviour:
   health: 100
   healthBar: {fileID: 7119065331944429532}
   winText: {fileID: 5518521832732569826, guid: 6107f3e3a048a444c87617eb27a1623f, type: 3}
+  winButton: {fileID: 0}
+  isDead: 0
   animation: {fileID: 5065135853851550626}
 --- !u!120 &8865714495123838577
 LineRenderer:

@@ -25,6 +25,7 @@ public class EnemyBase : MonoBehaviour, IHealth
         if (health <= 0)
         {
             HandleDeath();
+            Destroy(gameObject);
         }
     }
 
@@ -35,12 +36,10 @@ public class EnemyBase : MonoBehaviour, IHealth
 
     protected virtual void HandleDeath()
     {
+        Destroy(gameObject);
         isDead = true;
 
         winText.text = "You win!";
         GameManager.Instance.WinGame();
-        
-
-        Destroy(gameObject);
     }
 }

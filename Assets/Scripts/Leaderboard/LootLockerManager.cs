@@ -8,6 +8,8 @@ public class LootLockerManager : MonoBehaviour
 
     public bool sessionStarted;
 
+    public string loginStatus = "Starting...";
+
     public string currentRunName;
 
     private void Awake()
@@ -30,11 +32,32 @@ public class LootLockerManager : MonoBehaviour
             if (response.success)
             {
                 sessionStarted = true;
-                Debug.Log("Guest session started!");
+                loginStatus = "Login successful!";
             }
             else
             {
-                Debug.LogError("Guest login failed!");
+                loginStatus = "Login failed: " + response.errorData.message;
+            }
+        });
+    }
+
+    public void StartNewGuestSession()
+    {
+        sessionStarted = false;
+        currentRunName = "";
+        loginStatus = "Starting new session...";
+
+        LootLockerSDKManager.StartGuestSession(response =>
+        {
+            if (response.success)
+            {
+                sessionStarted = true;
+                loginStatus = "Login successful!";
+            }
+            else
+            {
+                sessionStarted = false;
+                loginStatus = "Login failed: " + response.errorData.message;
             }
         });
     }

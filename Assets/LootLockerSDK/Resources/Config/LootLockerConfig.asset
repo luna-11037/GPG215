@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: lootlocker.lootlockersdk.runtime::LootLocker.LootLockerConfig
   apiKey: 
   domainKey: 
-  selectedFileConfigId: Leaderboard
+  selectedFileConfigId: 
   game_version: 1.0.0.0
   publisher_account_scope_kind: 0
   publisher_account_scope_id: 0
-  sdk_version: 8.5.1
+  sdk_version: 
   logLevel: 2
   prettifyJson: 1
   obfuscateLogs: 1

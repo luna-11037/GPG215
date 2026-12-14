@@ -32,7 +32,7 @@ public class PlayerHealth : MonoBehaviour, IHealth
     protected void HandleDeath()
     {
         loseText.text = "You lose.";
-        GameManager.Instance.EndGame();
+        GameManager.Instance.LoseGame();
     }
 
 }

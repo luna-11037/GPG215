@@ -23,7 +23,7 @@ public class EnemyCarrot : EnemyBase
 
     private IEnumerator CarrotAttack()
     {
-        while (true)
+        while (!isDead)
         {
             yield return new WaitForSeconds(cooldown);
 

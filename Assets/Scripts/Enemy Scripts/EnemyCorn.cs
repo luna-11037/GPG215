@@ -26,7 +26,7 @@ public class EnemyCorn : EnemyBase
 
     private IEnumerator CornAttack()
     {
-        while (true)
+        while (!isDead)
         {
             yield return new WaitForSeconds(attackCooldown);
 

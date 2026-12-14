@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -6,6 +7,9 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance;
 
     [SerializeField] private GameObject endScreen;
+
+    [SerializeField] private GameObject winButton;
+    [SerializeField] private GameObject loseButton;
 
     private void Awake()
     {
@@ -20,18 +24,15 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    public void EndGame()
+    public void WinGame()
     {
         endScreen.SetActive(true);
+        loseButton.SetActive(false);
     }
 
-    public void LeaveGame()
+    public void LoseGame()
     {
-        Application.Quit();
-    }
-
-    public void ReloadScene()
-    {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        endScreen.SetActive(true);
+        winButton.SetActive(false);
     }
 }

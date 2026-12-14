@@ -1,14 +1,16 @@
 
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class EnemyBase : MonoBehaviour, IHealth
 {
     [SerializeField] protected float health = 100f;
     [SerializeField] protected HealthBarUI healthBar;
     [SerializeField] protected TMP_Text winText;
+    [SerializeField] protected Button winButton;
 
-    protected bool isDead = false;
+    public bool isDead = false;
 
     public virtual void HandleHealth(float damage)
     {
@@ -36,7 +38,8 @@ public class EnemyBase : MonoBehaviour, IHealth
         isDead = true;
 
         winText.text = "You win!";
-        GameManager.Instance.EndGame();
+        GameManager.Instance.WinGame();
+        
 
         Destroy(gameObject);
     }

@@ -29,8 +29,11 @@ public class BroccoliLaser : MonoBehaviour
     private float currentAngle;
     private bool isAttacking;
 
+    private bool isDead;
+
     private void Start()
     {
+        isDead = false;
         laserLine.enabled = false;
 
         currentAngle = -90f;
@@ -43,7 +46,7 @@ public class BroccoliLaser : MonoBehaviour
 
     private IEnumerator LaserLoop()
     {
-        while (true)
+        while (!isDead)
         {
             yield return new WaitForSeconds(chargeTime);
 
@@ -67,7 +70,16 @@ public class BroccoliLaser : MonoBehaviour
 
         FindPlayer();
 
-        HandleLaser();
+        EnemyBase enemy = gameObject.GetComponent<EnemyBase>();
+        if (enemy.isDead)
+        {
+            isDead = true;
+        }
+
+        if (!isDead)
+        {
+            HandleLaser();
+        }
     }
 
     private void FindPlayer()

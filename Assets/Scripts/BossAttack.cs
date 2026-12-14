@@ -29,6 +29,9 @@ public class BossLaser : MonoBehaviour
     private float currentAngle;
     private bool isAttacking;
 
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip takingDamage;
+
     private void Start()
     {
         laserLine.enabled = false;
@@ -125,5 +128,6 @@ public class BossLaser : MonoBehaviour
     private void DamagePlayer()
     {
         playerHealth.HandleHealth(laserDamage);
+        audioSource.PlayOneShot(takingDamage);
     }
 }

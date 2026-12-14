@@ -801,6 +801,7 @@ GameObject:
   - component: {fileID: 27695208}
   - component: {fileID: 27695207}
   - component: {fileID: 27695209}
+  - component: {fileID: 27695210}
   m_Layer: 0
   m_Name: polluted soil separated_1 (1)
   m_TagString: Untagged
@@ -898,12 +899,25 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 8, y: 2.21, z: 0.8307705}
-  m_Center: {x: 0, y: 0, z: -0.011732444}
+  m_Size: {x: 8, y: 1.9366467, z: 0.8307705}
+  m_Center: {x: 0, y: -0.13667712, z: -0.011732459}
+--- !u!114 &27695210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 27695206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98cdd364284c07c4695c6c633fdb1f7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  respawnPosition: {fileID: 950877074}
 --- !u!1 &29654574
 GameObject:
   m_ObjectHideFlags: 0
@@ -2505,6 +2519,7 @@ GameObject:
   - component: {fileID: 122594613}
   - component: {fileID: 122594615}
   - component: {fileID: 122594616}
+  - component: {fileID: 122594617}
   m_Layer: 0
   m_Name: spikes_0 (1)
   m_TagString: Untagged
@@ -2521,8 +2536,8 @@ Transform:
   m_GameObject: {fileID: 122594612}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 21.9, y: -0.25, z: 0}
-  m_LocalScale: {x: 0.50826466, y: 5.8873334, z: 1}
+  m_LocalPosition: {x: 22.878, y: 0.41, z: 0}
+  m_LocalScale: {x: 0.56417376, y: 4.912956, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1889236722}
@@ -2553,7 +2568,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2577,7 +2592,7 @@ SpriteRenderer:
   m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8382717070696663976, guid: 7edc9af2536870c4da6118ec0b718d95, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.4107318, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2616,7 +2631,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -2632,6 +2647,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 6.653528, y: 1.0991908}
   m_EdgeRadius: 0
+--- !u!114 &122594617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122594612}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98cdd364284c07c4695c6c633fdb1f7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  respawnPosition: {fileID: 950877074}
 --- !u!1 &125375221
 GameObject:
   m_ObjectHideFlags: 0
@@ -4994,7 +5022,7 @@ Transform:
   m_GameObject: {fileID: 229186553}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -620.7257, y: -28.32143, z: 0}
+  m_LocalPosition: {x: -620.7257, y: -27.78, z: 0}
   m_LocalScale: {x: 1.3172587, y: 0.28460482, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6660,6 +6688,7 @@ GameObject:
   m_Component:
   - component: {fileID: 282157301}
   - component: {fileID: 282157302}
+  - component: {fileID: 282157303}
   m_Layer: 0
   m_Name: Water death collider
   m_TagString: Untagged
@@ -6716,7 +6745,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.058124915}
+  m_Offset: {x: 0, y: -0.42229974}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -6726,8 +6755,21 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.8837502}
+  m_Size: {x: 1, y: 0.15540048}
   m_EdgeRadius: 0
+--- !u!114 &282157303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282157300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98cdd364284c07c4695c6c633fdb1f7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  respawnPosition: {fileID: 950877074}
 --- !u!1 &282893702
 GameObject:
   m_ObjectHideFlags: 0
@@ -16004,6 +16046,7 @@ GameObject:
   m_Component:
   - component: {fileID: 511151078}
   - component: {fileID: 511151079}
+  - component: {fileID: 511151080}
   m_Layer: 0
   m_Name: Water death collider
   m_TagString: Untagged
@@ -16060,7 +16103,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.045753285}
+  m_Offset: {x: 0, y: -0.41688463}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -16070,8 +16113,21 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.9084934}
+  m_Size: {x: 1, y: 0.16623074}
   m_EdgeRadius: 0
+--- !u!114 &511151080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 511151077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98cdd364284c07c4695c6c633fdb1f7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  respawnPosition: {fileID: 950877074}
 --- !u!1 &513996363
 GameObject:
   m_ObjectHideFlags: 0
@@ -17034,7 +17090,7 @@ Transform:
   m_GameObject: {fileID: 565116054}
   serializedVersion: 2
   m_LocalRotation: {x: -0.66789836, y: -0, z: -0, w: 0.74425256}
-  m_LocalPosition: {x: -1.58, y: 0.95, z: 0}
+  m_LocalPosition: {x: -1.5, y: 0.95, z: 0}
   m_LocalScale: {x: 0.58, y: 0.64, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -30954,7 +31010,7 @@ Transform:
   m_GameObject: {fileID: 757763578}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 82.36, y: -29.49, z: -1}
+  m_LocalPosition: {x: 87.51, y: -27.86, z: -1}
   m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -36025,6 +36081,7 @@ GameObject:
   - component: {fileID: 775644452}
   - component: {fileID: 775644454}
   - component: {fileID: 775644455}
+  - component: {fileID: 775644456}
   m_Layer: 0
   m_Name: spikes_0 (2)
   m_TagString: Untagged
@@ -36094,10 +36151,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8382717070696663976, guid: 7edc9af2536870c4da6118ec0b718d95, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.4117647, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -36136,7 +36193,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -36152,6 +36209,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 6.4132223, y: 1.0772777}
   m_EdgeRadius: 0
+--- !u!114 &775644456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 775644451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98cdd364284c07c4695c6c633fdb1f7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  respawnPosition: {fileID: 950877074}
 --- !u!1 &776361079
 GameObject:
   m_ObjectHideFlags: 0
@@ -38780,6 +38850,37 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &950877073
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 950877074}
+  m_Layer: 0
+  m_Name: Respawn position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &950877074
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950877073}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.61, y: -4.51, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &951267823
 GameObject:
   m_ObjectHideFlags: 0
@@ -60683,11 +60784,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 131085699902003003, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 90.42
+      value: -8.37
       objectReference: {fileID: 0}
     - target: {fileID: 131085699902003003, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -30.6
+      value: -3.93
       objectReference: {fileID: 0}
     - target: {fileID: 131085699902003003, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
       propertyPath: m_LocalPosition.z
@@ -60723,6 +60824,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1975550914689334450, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
       propertyPath: m_Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 1975550914689334450, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+      propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 5242131596198748505, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
@@ -82459,3 +82564,4 @@ SceneRoots:
   - {fileID: 1662518574}
   - {fileID: 756834002}
   - {fileID: 697642124}
+  - {fileID: 950877074}

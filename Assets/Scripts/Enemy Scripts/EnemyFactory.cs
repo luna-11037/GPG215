@@ -6,7 +6,6 @@ public enum EnemyType
     Broccoli,
     Carrot,
     Corn,
-    CornBomb
 }
 
 public class EnemyFactory : MonoBehaviour
@@ -15,7 +14,6 @@ public class EnemyFactory : MonoBehaviour
     [SerializeField] private EnemyBase broccoliPrefab;
     [SerializeField] private EnemyBase carrotPrefab;
     [SerializeField] private EnemyBase cornPrefab;
-    [SerializeField] private EnemyBase cornBombPrefab;
 
     public EnemyBase CreateEnemy(EnemyType enemyType, Vector3 position)
     {
@@ -34,10 +32,6 @@ public class EnemyFactory : MonoBehaviour
             case EnemyType.Corn:
                 prefab = cornPrefab;
                 break;
-
-            case EnemyType.CornBomb:
-                prefab = cornBombPrefab;
-                break;
         }
 
         if (prefab == null)
@@ -46,6 +40,6 @@ public class EnemyFactory : MonoBehaviour
             return null;
         }
 
-        return Instantiate(prefab, position, Quaternion.Euler(0, 90, 0));
+        return Instantiate(prefab, position, Quaternion.Euler(0, 0, 0));
     }
 }

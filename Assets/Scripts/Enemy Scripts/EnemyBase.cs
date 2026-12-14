@@ -20,8 +20,6 @@ public class EnemyBase : MonoBehaviour, IHealth
         health -= damage;
         healthBar.SetHealthBar(health);
 
-        Debug.Log("Enemy hit! Health: " + health);
-
         if (health <= 0)
         {
             HandleDeath();

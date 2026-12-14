@@ -129,6 +129,15 @@ public class Blade : MonoBehaviour
                 enemy.HandleHealth(bladeDamage);
             }
         }
+        if (other.gameObject.layer == 9)
+        {
+            CornBomb bomb = other.GetComponent<CornBomb>();
+
+            if(bomb != null)
+            {
+                bomb.HandleHealth(bladeDamage);
+            }
+        }
     }
 
 }

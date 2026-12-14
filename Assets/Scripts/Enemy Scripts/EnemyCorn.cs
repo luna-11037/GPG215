@@ -8,6 +8,7 @@ public class EnemyCorn : EnemyBase
     [SerializeField] private Transform bombSpawnPoint;
     [SerializeField] private CornPool cornPool;
     [SerializeField] private Transform player;
+    [SerializeField] private Animator animator;
 
     [Header("Attack Settings")]
     [SerializeField] private int bombAmount = 3;
@@ -31,6 +32,8 @@ public class EnemyCorn : EnemyBase
 
             for (int i = 0; i < bombAmount; i++)
             {
+                animator.Play("CornDupli");
+
                 Vector3 targetPosition = player.position;
 
                 targetPosition.x += Random.Range(-spreadDistance, spreadDistance);

@@ -16263,6 +16263,66 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &547334799 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+  m_PrefabInstance: {fileID: 1052700155}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &547334800
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 547334799}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d0e989c95923d104193a2acf374b16ea, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &547334801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 547334799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9f38a9ab1b1fc94081b64a3d36d11f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossLaser
+  playerPosition: {fileID: 865899338}
+  playerHealth: {fileID: 865899337}
+  laserOrigin: {fileID: 547334802}
+  laserLine: {fileID: 0}
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  animation: {fileID: 0}
+  chargeTime: 1
+  activeTime: 2
+  cooldownTime: 2
+  beamLength: 20
+  turnSpeed: 90
+  laserDamage: 2
+  audioSource: {fileID: 2026998717}
+  takingDamage: {fileID: 8300000, guid: f9ad70c323e663f489a904ecd0bc9571, type: 3}
+--- !u!4 &547334802 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+  m_PrefabInstance: {fileID: 1052700155}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &551423084
 GameObject:
   m_ObjectHideFlags: 0
@@ -37076,6 +37136,22 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &865899337 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3780207362320449676, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+  m_PrefabInstance: {fileID: 1331008699}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 397111c21e4b997468b7365442f44c83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthScript
+--- !u!4 &865899338 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 131085699902003003, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+  m_PrefabInstance: {fileID: 1331008699}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &871947039
 GameObject:
   m_ObjectHideFlags: 0
@@ -44796,6 +44872,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1292088137}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1052700155
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.78787
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.78787
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.78787
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 87.07
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -28.31
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.68
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6483857
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.76131207
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 99.16
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      propertyPath: m_Name
+      value: VegetableSamuraiCarrotBoss
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 547334801}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 547334800}
+  m_SourcePrefab: {fileID: 100100000, guid: 8ab5e0dfa27ee874fbaab627716aa928, type: 3}
 --- !u!1 &1053351093
 GameObject:
   m_ObjectHideFlags: 0
@@ -69428,8 +69579,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1805276856}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.72300583, w: 0.690842}
-  m_LocalPosition: {x: 12.210001, y: 0.020002723, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: 0.71816504, w: 0.69587284}
+  m_LocalPosition: {x: 14.48, y: 1.68, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -69452,7 +69603,7 @@ MonoBehaviour:
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
   m_Color: {r: 0.9245283, g: 0.50861055, b: 0.21456027, a: 1}
-  m_Intensity: 4
+  m_Intensity: 10
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 5929e27d0000000043581a72
@@ -69473,10 +69624,10 @@ MonoBehaviour:
   m_LocalBounds:
     m_Center: {x: 0, y: -0.00000011920929, z: 0}
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
-  m_PointLightInnerAngle: 23.82
-  m_PointLightOuterAngle: 33.8
+  m_PointLightInnerAngle: 47.93
+  m_PointLightOuterAngle: 47.93
   m_PointLightInnerRadius: 2.9863427
-  m_PointLightOuterRadius: 5.5108275
+  m_PointLightOuterRadius: 7.9362464
   m_ShapeLightParametricSides: 5
   m_ShapeLightParametricAngleOffset: 0
   m_ShapeLightParametricRadius: 1
@@ -70220,7 +70371,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -70262,8 +70413,8 @@ Transform:
   m_GameObject: {fileID: 1824914141}
   serializedVersion: 2
   m_LocalRotation: {x: 0.01585879, y: 0.49667668, z: -0.02769427, w: 0.8673488}
-  m_LocalPosition: {x: -593.886, y: -27.941431, z: -1.15}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalPosition: {x: -593.26, y: -27.98, z: -0.78}
+  m_LocalScale: {x: 10.061, y: 10.061, z: 5.0305}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1662518574}
@@ -81108,3 +81259,4 @@ SceneRoots:
   - {fileID: 697642124}
   - {fileID: 950877074}
   - {fileID: 2026998718}
+  - {fileID: 1052700155}

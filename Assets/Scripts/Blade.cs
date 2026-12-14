@@ -133,7 +133,7 @@ public class Blade : MonoBehaviour
         {
             CornBomb bomb = other.GetComponent<CornBomb>();
 
-            if(bomb != null)
+            if (bomb != null)
             {
                 bomb.HandleHealth(bladeDamage);
             }

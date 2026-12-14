@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent (typeof(Rigidbody2D))]
+[RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
     #region AnimCaller Bools
@@ -84,7 +84,7 @@ public class PlayerMovement : MonoBehaviour
     {
         CheckCollisions();
 
-       
+
         HandleJump();
         HandleDirection();
         HandleGravity();
@@ -114,7 +114,7 @@ public class PlayerMovement : MonoBehaviour
 
         if (hitRoof)
         {
-            playerVelocity.y = Mathf.Min(0,playerVelocity.y);
+            playerVelocity.y = Mathf.Min(0, playerVelocity.y);
         }
 
         if (!isGrounded && hitGround)
@@ -125,8 +125,9 @@ public class PlayerMovement : MonoBehaviour
 
             callIsIdle = true; //Added for anim call
         }
-        else if(isGrounded && !hitGround){
-            isGrounded= false;
+        else if (isGrounded && !hitGround)
+        {
+            isGrounded = false;
             frameLeftGrounded = time;
         }
     }
@@ -145,7 +146,7 @@ public class PlayerMovement : MonoBehaviour
     {
         //Detects jump ending early when it isnt already true, when the player isnt on the ground, when jump was not held, and when player is moving up
         //This variable is to have shorter jump height when you only press it and dont hold down
-        if (!endedJumpEarly && !isGrounded && !jumpHeld && playerVelocity.y > 0) 
+        if (!endedJumpEarly && !isGrounded && !jumpHeld && playerVelocity.y > 0)
         {
             endedJumpEarly = true;
         }
@@ -167,8 +168,8 @@ public class PlayerMovement : MonoBehaviour
     {
         endedJumpEarly = false;
         timeJumpWasPressed = 0;
-        bufferedJumpUsable= false;
-        coyoteUsable= false;
+        bufferedJumpUsable = false;
+        coyoteUsable = false;
         playerVelocity.y = stats.jumpPower;
     }
 

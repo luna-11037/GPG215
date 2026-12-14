@@ -2,7 +2,7 @@
 using System.Collections;
 using UnityEngine;
 
-public class BossLaser : MonoBehaviour
+public class BroccoliLaser : MonoBehaviour
 {
     [Header("References")]
     //[SerializeField] private GameObject player;

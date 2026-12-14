@@ -18,6 +18,7 @@ public class AnimationCaller : MonoBehaviour
 
     private void Update()
     {
+        #region MC Animations
         if (animatorReference != null && movementRef != null){ 
      
 
@@ -42,23 +43,12 @@ public class AnimationCaller : MonoBehaviour
             {
                 fireForceIdle();
             }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         }
-    }
+        #endregion
+
+        
+        
+        }
 
     #region MC anim calls
     public void fireMCJump()
@@ -84,7 +74,29 @@ public class AnimationCaller : MonoBehaviour
         movementRef.callIsLasering = false;
     }
 
-   
+
+    #endregion
+
+    #region Carrot Anim Calls
+    public void fireCarrotSlam()
+    {
+        animatorReference.SetTrigger("IsCarrotFlop");
+    }
+    public void fireCarrotDamaged()
+    {
+        animatorReference.SetTrigger("IsCarrotHurt");
+    }
+    #endregion
+
+    #region Corn Anim Calls
+    public void fireCornDupli()
+    {
+        animatorReference.SetTrigger("IsDupli");
+    }
+    public void fireCornWalking()
+    {
+        animatorReference.SetTrigger("IsWalking");
+    }
     #endregion
     public void fireForceIdle()
     {

@@ -10871,6 +10871,7 @@ GameObject:
   - component: {fileID: 472935815}
   - component: {fileID: 472935816}
   - component: {fileID: 472935817}
+  - component: {fileID: 472935818}
   m_Layer: 3
   m_Name: Player
   m_TagString: Untagged
@@ -10890,6 +10891,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 938e7f9164240814fb0e57640d771118, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  callAnimJump: 0
+  callAnimRunRight: 0
+  callAnimRunLeft: 0
+  callIsLasering: 0
+  callIsIdle: 0
   stats: {fileID: 472935815}
   actions: {fileID: -944628639613478452, guid: ad5d61dfa48e595448c34516573061a7, type: 3}
   rb: {fileID: 472935811}
@@ -11100,6 +11106,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &472935818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 472935809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7645dcdf19320d4c97c85ddccd53d3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationCaller
+  animatorReference: {fileID: 472935817}
+  movementRef: {fileID: 472935810}
 --- !u!1 &481672583
 GameObject:
   m_ObjectHideFlags: 0

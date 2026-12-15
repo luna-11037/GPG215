@@ -31,6 +31,9 @@ public class BroccoliLaser : MonoBehaviour
 
     private bool isDead;
 
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip takingDamage;
+
     private void Start()
     {
         isDead = false;
@@ -141,5 +144,6 @@ public class BroccoliLaser : MonoBehaviour
     private void DamagePlayer()
     {
         playerHealth.HandleHealth(laserDamage);
+        audioSource.PlayOneShot(takingDamage);
     }
 }

@@ -52,6 +52,9 @@ public class PlayerMovement : MonoBehaviour
     private bool coyoteUsable;
     private float timeJumpWasPressed;
 
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip jumpSound;
+
     private void OnEnable()
     {
         actions.FindActionMap("Player").Enable();
@@ -171,6 +174,7 @@ public class PlayerMovement : MonoBehaviour
         bufferedJumpUsable = false;
         coyoteUsable = false;
         playerVelocity.y = stats.jumpPower;
+        audioSource.PlayOneShot(jumpSound);
     }
 
     private void HandleDirection()

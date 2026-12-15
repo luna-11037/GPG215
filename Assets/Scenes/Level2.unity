@@ -4089,6 +4089,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 832319524}
   m_CullTransparentMesh: 1
+--- !u!114 &853391693 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1199670315669373844, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+  m_PrefabInstance: {fileID: 1057810675}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 397111c21e4b997468b7365442f44c83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthScript
+--- !u!4 &853391694 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6661643087300366403, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+  m_PrefabInstance: {fileID: 1057810675}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &860099707
 GameObject:
   m_ObjectHideFlags: 0
@@ -4970,6 +4986,83 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a37a0ad569450a240a129494943e56fd, type: 3}
+--- !u!1001 &1044098180
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -25.190422
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -68.979774
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261034669869022026, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4823689452255090472, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: winButton
+      value: 
+      objectReference: {fileID: 1551290127}
+    - target: {fileID: 6419262262824290248, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: m_Name
+      value: BroccoliBrawler
+      objectReference: {fileID: 0}
+    - target: {fileID: 6509095917232459451, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: audioSource
+      value: 
+      objectReference: {fileID: 10978081}
+    - target: {fileID: 6509095917232459451, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: playerHealth
+      value: 
+      objectReference: {fileID: 853391693}
+    - target: {fileID: 6509095917232459451, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: takingDamage
+      value: 
+      objectReference: {fileID: 8300000, guid: f9ad70c323e663f489a904ecd0bc9571, type: 3}
+    - target: {fileID: 6509095917232459451, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 853391694}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d46c17b89b81f6641b005b82956b7646, type: 3}
 --- !u!1 &1050128469
 GameObject:
   m_ObjectHideFlags: 0
@@ -5056,10 +5149,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1172252128524672481, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+      propertyPath: bossAttack
+      value: 
+      objectReference: {fileID: 8300000, guid: a3f17e28891b81c47ae41fd1bf0b2802, type: 3}
+    - target: {fileID: 1172252128524672481, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+      propertyPath: attackSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 10619ecce23f9244f9e6b5c5907c5e89, type: 3}
+    - target: {fileID: 1172252128524672481, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+      propertyPath: audioSource
+      value: 
+      objectReference: {fileID: 10978081}
     - target: {fileID: 1330068698308036437, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3605992520655938273, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+      propertyPath: jumpSound
+      value: 
+      objectReference: {fileID: 8300000, guid: e24af4f29ae318346826ebade6563c8e, type: 3}
+    - target: {fileID: 3605992520655938273, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
+      propertyPath: audioSource
+      value: 
+      objectReference: {fileID: 10978081}
     - target: {fileID: 6661643087300366403, guid: 7c91d81f59c1a7d4ba5b69ba37a98533, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.48
@@ -26814,3 +26927,4 @@ SceneRoots:
   - {fileID: 707462155}
   - {fileID: 1423232897}
   - {fileID: 1143961497}
+  - {fileID: 1044098180}

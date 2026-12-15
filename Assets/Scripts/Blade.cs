@@ -25,6 +25,10 @@ public class Blade : MonoBehaviour
     private Camera cam;
     private CircleCollider2D circleCollider;
 
+    [SerializeField] private AudioClip attackSound;
+    [SerializeField] private AudioClip bossAttack;
+    [SerializeField] AudioSource audioSource;
+
     void Start()
     {
         cam = Camera.main;
@@ -51,6 +55,7 @@ public class Blade : MonoBehaviour
         if (pressAction.action.WasPressedThisFrame())
         {
             StartCutting();
+            audioSource.PlayOneShot(attackSound);
         }
 
         if (isCutting && pressAction.action.IsPressed())
@@ -127,6 +132,7 @@ public class Blade : MonoBehaviour
             if (enemy != null)
             {
                 enemy.HandleHealth(bladeDamage);
+                audioSource.PlayOneShot(bossAttack);
             }
         }
         if (other.gameObject.layer == 9)
@@ -136,6 +142,7 @@ public class Blade : MonoBehaviour
             if (bomb != null)
             {
                 bomb.HandleHealth(bladeDamage);
+                audioSource.PlayOneShot(bossAttack);
             }
         }
     }

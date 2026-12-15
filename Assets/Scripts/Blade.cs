@@ -61,7 +61,7 @@ public class Blade : MonoBehaviour
         if (isCutting && pressAction.action.IsPressed())
         {
             UpdateCut();
-            //audioSource.PlayOneShot(attackSound);
+            
 
         }
 

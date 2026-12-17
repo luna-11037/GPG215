@@ -10,7 +10,7 @@ public class Blade : MonoBehaviour
 
     [Header("References")]
     public GameObject bladeTrailPrefab;
-    [SerializeField] private BossHealth bossHealth;
+    [SerializeField] private EnemyBase health;
 
     [Header("Variables")]
     public float minCuttingVelocity = 0.001f;
@@ -24,6 +24,10 @@ public class Blade : MonoBehaviour
     private Rigidbody2D rb;
     private Camera cam;
     private CircleCollider2D circleCollider;
+
+    [SerializeField] private AudioClip attackSound;
+    [SerializeField] private AudioClip bossAttack;
+    [SerializeField] AudioSource audioSource;
 
     void Start()
     {
@@ -51,6 +55,7 @@ public class Blade : MonoBehaviour
         if (pressAction.action.WasPressedThisFrame())
         {
             StartCutting();
+            audioSource.PlayOneShot(attackSound);
         }
 
         if (isCutting && pressAction.action.IsPressed())
@@ -96,6 +101,8 @@ public class Blade : MonoBehaviour
             transform
         );
 
+
+
         isCutting = true;
         circleCollider.enabled = false;
     }
@@ -118,12 +125,24 @@ public class Blade : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        
-        if (bossHealth != null)
+        if (other.gameObject.layer == 6)
         {
-            if (other.gameObject.layer == 6)
+            EnemyBase enemy = other.GetComponent<EnemyBase>();
+
+            if (enemy != null)
             {
-                bossHealth.TakeDamage(bladeDamage);
+                enemy.HandleHealth(bladeDamage);
+                audioSource.PlayOneShot(bossAttack);
+            }
+        }
+        if (other.gameObject.layer == 9)
+        {
+            CornBomb bomb = other.GetComponent<CornBomb>();
+
+            if (bomb != null)
+            {
+                bomb.HandleHealth(bladeDamage);
+                audioSource.PlayOneShot(bossAttack);
             }
         }
     }

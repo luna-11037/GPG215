@@ -1,11 +1,18 @@
+
 using UnityEngine;
-using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
 
     [SerializeField] private GameObject endScreen;
+    [SerializeField] private Button endButton;
+    [SerializeField] private TMP_Text buttonText;
+    [SerializeField] private TMP_Text winText;
+
+    private bool playerWon;
 
     private void Awake()
     {
@@ -14,24 +21,36 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        if (endScreen != null)
-        {
-            endScreen.SetActive(false);
-        }
+        endScreen.SetActive(false);
     }
 
-    public void EndGame()
+    public void WinGame()
     {
+        playerWon = true;
+
         endScreen.SetActive(true);
+        winText.text = "You win!";
+        buttonText.text = "Continue";
     }
 
-    public void LeaveGame()
+    public void LoseGame()
     {
-        Application.Quit();
+        playerWon = false;
+
+        endScreen.SetActive(true);
+        winText.text = "You lose!";
+        buttonText.text = "Retry";
     }
 
-    public void ReloadScene()
+    public void EndButtonPressed()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        if (playerWon)
+        {
+            SceneManagerScript.Instance.LoadNextLevel();
+        }
+        else
+        {
+            SceneManagerScript.Instance.RetryLevel();
+        }
     }
 }
